@@ -1,7 +1,7 @@
 {
     "identifier": "com.pa.kasa.hcom-client",
     "display_name": "Hardcore Combat Overhaul Mod - client",
-    "description": "Contains H-COM unit models and textures. IMPORTANT: Disable this mod before joining any non-H-COM game, as it overrides base game files. It does not automatically disable when the H-COM server mod is disabled, despite what CMM may indicate.",
+    "description": "Contains H-COM unit models and textures. IMPORTANT: Disable this mod before joining any non-H-COM game, as it overrides base game files.",
     "author": "kasa",
     "signature": " ",
     "priority": 142,
@@ -16,9 +16,9 @@
         "titans"
     ],
     "context": "client",
-    "date": "2026-12-02",
+    "date": "2026-12-06",
     "build": "124723",
-    "version": "2.2.1",
+    "version": "2.2.2",
     "dependencies": [
         "com.pa.kasa.hcom-server"
     ],
